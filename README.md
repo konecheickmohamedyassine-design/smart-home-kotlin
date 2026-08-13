@@ -26,8 +26,6 @@ Le projet modélise :
 Le point d'entrée est la fonction `main()` dans `Main.kt`. Vous pouvez l'exécuter :
 
 - Sur [Kotlin Playground](https://play.kotlinlang.org/)
-- Dans IntelliJ IDEA ou Android Studio (clic droit → Run 'MainKt')
-
 ## Auteur
 
 Koné Cheick Mohamed Yassine
